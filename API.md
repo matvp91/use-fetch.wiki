@@ -2,7 +2,7 @@
 
 ### Options
 
-Defined in: [types.ts:29](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L29)
+Defined in: [types.ts:29](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L29)
 
 Options.
 
@@ -16,9 +16,9 @@ Options.
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="fetchonmount"></a> `fetchOnMount?` | `boolean` | When initialData is defined, the first render is skipped since the data is already available. If you prefer not to skip the initial render, enable this option. When initialData is undefined, this setting has no effect. | [types.ts:41](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L41) |
-| <a id="initialdata"></a> `initialData?` | `T` | Initial data. When provided, the data will no longer be nullable and will use this value instead. This is especially useful when passing data from the server to the client (eg; with RSC or SSR) to prepopulate the hook. | [types.ts:35](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L35) |
-| <a id="refetchinterval"></a> `refetchInterval?` | `number` | Refetches the data periodically, using the given interval in seconds. | [types.ts:45](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L45) |
+| <a id="fetchonmount"></a> `fetchOnMount?` | `boolean` | When initialData is defined, the first render is skipped since the data is already available. If you prefer not to skip the initial render, enable this option. When initialData is undefined, this setting has no effect. | [types.ts:41](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L41) |
+| <a id="initialdata"></a> `initialData?` | `T` | Initial data. When provided, the data will no longer be nullable and will use this value instead. This is especially useful when passing data from the server to the client (eg; with RSC or SSR) to prepopulate the hook. | [types.ts:35](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L35) |
+| <a id="refetchinterval"></a> `refetchInterval?` | `number` | Refetches the data periodically, using the given interval in seconds. | [types.ts:45](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L45) |
 
 #### Methods
 
@@ -26,7 +26,7 @@ Options.
 
 > `optional` **onError**(`error`): `void`
 
-Defined in: [types.ts:50](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L50)
+Defined in: [types.ts:50](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L50)
 
 Callback when an error occurs.
 
@@ -44,7 +44,7 @@ Callback when an error occurs.
 
 > `optional` **onLoading**(): `void`
 
-Defined in: [types.ts:59](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L59)
+Defined in: [types.ts:59](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L59)
 
 Called when the fetcher starts loading data.
 
@@ -56,7 +56,7 @@ Called when the fetcher starts loading data.
 
 > `optional` **onSuccess**(`data`): `void`
 
-Defined in: [types.ts:55](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L55)
+Defined in: [types.ts:55](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L55)
 
 Callback triggered when the fetcher completes successfully.
 
@@ -74,7 +74,7 @@ Callback triggered when the fetcher completes successfully.
 
 ### UseFetchReturn
 
-Defined in: [types.ts:85](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L85)
+Defined in: [types.ts:85](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L85)
 
 Return value for useFetch.
 
@@ -88,9 +88,9 @@ Return value for useFetch.
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="data"></a> `data` | `T` | The last result of the fetcher. | [types.ts:89](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L89) |
-| <a id="error"></a> `error` | `unknown` | An error occured, will be cleared when the fetcher runs a second time. | [types.ts:94](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L94) |
-| <a id="isloading"></a> `isLoading` | `boolean` | Whether the fetcher is executing. | [types.ts:98](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L98) |
+| <a id="data"></a> `data` | `T` | The last result of the fetcher. | [types.ts:89](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L89) |
+| <a id="error"></a> `error` | `unknown` | An error occured, will be cleared when the fetcher runs a second time. | [types.ts:94](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L94) |
+| <a id="isloading"></a> `isLoading` | `boolean` | Whether the fetcher is executing. | [types.ts:98](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L98) |
 
 #### Methods
 
@@ -98,7 +98,7 @@ Return value for useFetch.
 
 > **refetch**(): `void`
 
-Defined in: [types.ts:102](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L102)
+Defined in: [types.ts:102](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L102)
 
 In case you'd like to manually refetch the data.
 
@@ -112,7 +112,7 @@ In case you'd like to manually refetch the data.
 
 > **Fetcher**\<`T`, `K`\> = (`ctx`) => `Promise`\<`T`\>
 
-Defined in: [types.ts:4](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L4)
+Defined in: [types.ts:4](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L4)
 
 Fetcher, an async function that resolves or rejects into data.
 
@@ -139,7 +139,7 @@ Fetcher, an async function that resolves or rejects into data.
 
 > **FetcherContext**\<`K`\> = `object`
 
-Defined in: [types.ts:9](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L9)
+Defined in: [types.ts:9](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L9)
 
 Context given to each fetcher call.
 
@@ -153,8 +153,8 @@ Context given to each fetcher call.
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="key"></a> `key` | `K` | The currently active key. | [types.ts:13](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L13) |
-| <a id="signal"></a> `signal` | `AbortSignal` | You can use the signal to implement abort logic in your fetcher. A pending fetcher call will be aborted when new data is about to be fetched. | [types.ts:18](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L18) |
+| <a id="key"></a> `key` | `K` | The currently active key. | [types.ts:13](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L13) |
+| <a id="signal"></a> `signal` | `AbortSignal` | You can use the signal to implement abort logic in your fetcher. A pending fetcher call will be aborted when new data is about to be fetched. | [types.ts:18](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L18) |
 
 ***
 
@@ -162,7 +162,7 @@ Context given to each fetcher call.
 
 > **Key** = `string` \| readonly \[`any`, `...unknown[]`\] \| `Record`\<`any`, `any`\>
 
-Defined in: [types.ts:24](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L24)
+Defined in: [types.ts:24](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L24)
 
 Key identifier.
 
@@ -172,7 +172,7 @@ Key identifier.
 
 > **OptionsWithDebounce**\<`T`\> = [`Options`](#options)\<`T`\> & `object`
 
-Defined in: [types.ts:75](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L75)
+Defined in: [types.ts:75](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L75)
 
 Options, for debounce purposes.
 
@@ -180,7 +180,7 @@ Options, for debounce purposes.
 
 | Name | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `debounceDelay` | `number` | The debounce delay, in seconds. | [types.ts:79](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L79) |
+| `debounceDelay` | `number` | The debounce delay, in seconds. | [types.ts:79](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L79) |
 
 #### Type Parameters
 
@@ -194,7 +194,7 @@ Options, for debounce purposes.
 
 > **OptionsWithInitialData**\<`T`\> = [`Options`](#options)\<`T`\> & `object`
 
-Defined in: [types.ts:65](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L65)
+Defined in: [types.ts:65](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L65)
 
 Options, with initial data defined.
 
@@ -202,7 +202,7 @@ Options, with initial data defined.
 
 | Name | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `initialData` | `T` | Mandatory initial data. | [types.ts:69](https://github.com/matvp91/use-fetch/blob/main/src/types.ts#L69) |
+| `initialData` | `T` | Mandatory initial data. | [types.ts:69](https://github.com/matvp91/use-fetch/tree/main/src/types.ts#L69) |
 
 #### Type Parameters
 
@@ -220,7 +220,7 @@ Options, with initial data defined.
 
 > **useFetch**\<`T`, `K`\>(`fetcher`, `key`, `options`): [`UseFetchReturn`](#usefetchreturn)\<`T`\>
 
-Defined in: [use-fetch.tsx:21](https://github.com/matvp91/use-fetch/blob/main/src/use-fetch.tsx#L21)
+Defined in: [use-fetch.tsx:21](https://github.com/matvp91/use-fetch/tree/main/src/use-fetch.tsx#L21)
 
 useFetch with initial data provided.
 
@@ -249,7 +249,7 @@ The fetch result with guaranteed data type T.
 
 > **useFetch**\<`T`, `K`\>(`fetcher`, `key`, `options?`): [`UseFetchReturn`](#usefetchreturn)\<`T` \| `null`\>
 
-Defined in: [use-fetch.tsx:37](https://github.com/matvp91/use-fetch/blob/main/src/use-fetch.tsx#L37)
+Defined in: [use-fetch.tsx:37](https://github.com/matvp91/use-fetch/tree/main/src/use-fetch.tsx#L37)
 
 useFetch without initial data.
 
@@ -280,7 +280,7 @@ The fetch result with type T or null if data is not yet loaded.
 
 > **useFetchDebounced**\<`T`, `K`\>(`fetcher`, `key`, `options`): [`UseFetchReturn`](#usefetchreturn)\<`T` \| `null`\>
 
-Defined in: [use-fetch-debounced.ts:13](https://github.com/matvp91/use-fetch/blob/main/src/use-fetch-debounced.ts#L13)
+Defined in: [use-fetch-debounced.ts:13](https://github.com/matvp91/use-fetch/tree/main/src/use-fetch-debounced.ts#L13)
 
 Debounced fetch data.
 
