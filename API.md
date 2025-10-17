@@ -1,7 +1,4 @@
-Welcome to the use-fetch wiki!
-[**@matvp91/use-fetch**](README.md)
-
-***
+# API
 
 ## Interfaces
 
